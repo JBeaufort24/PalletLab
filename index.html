@@ -108,6 +108,7 @@ header h1 {
 header p {
   color: var(--text-muted);
   font-size: 1rem;
+  margin: 20px 100px;
 }
 
 .container {
@@ -392,15 +393,11 @@ button:hover{
   display: grid;
   /* Automatically fits as many cards as possible per row. 
      Each card will be at least 180px wide and up to a maximum of 250px wide. */
-  grid-template-columns: repeat(auto-fit, minmax(50px, 100px));
+  grid-template-columns: repeat(auto-fit, minmax(100px, 300px));
   gap: 10px;
   justify-content: center; /* Centers cards on larger screens */
   padding: 10px;
-  max-width: 80vw;
-}
-
-article{
-  margin: 5px 0;
+  max-width: 100vw;
 }
 
 .color-box{
@@ -466,7 +463,6 @@ article{
 #scrollToTopBtn:active {
   transform: translateY(0);
 }
-
 
 #color-id-red{
   background: var(--main-color-dark);
@@ -684,11 +680,6 @@ article{
   transform: scaleX(1);
 }
 
-/*Contrast Color*/
-.contrast-me{
-  color: contrast-color(white)
-}
-
 /* Media query targeting mobile devices and small screens */
 @media screen and (max-width: 600px) {
   section {
@@ -710,6 +701,11 @@ article{
   justify-content: center; /* Centers cards on larger screens */
   padding: 5px;
   }
+  
+  article .color-box .color-title, article .color-box .color-code {
+  transition: color 0.2s ease;
+}
+
   
   .color-box {
   width: 100%;
@@ -748,7 +744,10 @@ nav {
 </head>
 
 <body>
-  <header class="palletlab-header">Welcome to<br><span class="pallet-lab">PalletLab</span></header>
+  <header class="palletlab-header">
+    <h1>Welcome to<br><span class="pallet-lab">PalletLab</span></h1>
+    <p>Welcome to a free color palette library built for designers and developers. Browse swatches for your next project, experiment with built-in tools right in your browser, and check contrast indicators on every card so your text and backgrounds stay easy to read.</p>
+  </header>
   
   <nav class="pallet-nav">
     <div class="nav-lists">
@@ -866,7 +865,7 @@ nav {
         <article>
           <div class="color-box" id="burgundy" style="background: #722d48">
             <h2 class="color-title">burgundy</h2>
-            <h3 class="color-code">#722d48</h3>
+            <h3 class="color-code">#722d48<br>rgb(114, 45, 72)</h3>
           </div>
         </article>
         <article>
@@ -910,8 +909,8 @@ nav {
         </article>
         <article>
           <div class="color-box" id="hazelnut-kisses" style="background: #77281a">
-            <h2 class="color-title contrast-me">hazelnut kisses</h2>
-            <h3 class="color-code contrast-me">#77281a<br>rgb(119, 40, 26)</h3>
+            <h2 class="color-title">hazelnut kisses</h2>
+            <h3 class="color-code">#77281a<br>rgb(119, 40, 26)</h3>
           </div>
         </article>
          <article>
@@ -1048,26 +1047,26 @@ nav {
         </article>
         <article>
           <div class="color-box" id="shy-green" style="background: #e6e9db">
-            <h2 class="color-title contrast-me">shy green</h2>
-            <h3 class="color-code contrast-me">#e6e9db<br>rgb(230, 233, 219)</h3>
+            <h2 class="color-title">shy green</h2>
+            <h3 class="color-code">#e6e9db<br>rgb(230, 233, 219)</h3>
           </div>
         </article>
         <article>
           <div class="color-box" id="aquamarine" style="background: #2fdfb3">
-            <h2 class="color-title contrast-me">aquamarine</h2>
-            <h3 class="color-code contrast-me">#2fdfb3<br>rgb(47, 223, 179)</h3>
+            <h2 class="color-title">aquamarine</h2>
+            <h3 class="color-code">#2fdfb3<br>rgb(47, 223, 179)</h3>
           </div>
         </article>
         <article>
-          <div class="color-box" id="zucchini" style="background: #134234">
-            <h2 class="color-title contrast-me">zucchini</h2>
-            <h3 class="color-code contrast-me">#134234<br>rgb(19, 66, 52)</h3>
+          <div class="color-box " id="zucchini" style="background: #134234">
+            <h2 class="color-title">zucchini</h2>
+            <h3 class="color-code">#134234<br>rgb(19, 66, 52)</h3>
           </div>
         </article>
         <article>
           <div class="color-box" id="neon-lime" style="background: #aaff00">
-            <h2 class="color-title contrast-me">neon lime</h2>
-            <h3 class="color-code contrast-me">#aaff00<br>rgb(170, 255, 0)</h3>
+            <h2 class="color-title">neon lime</h2>
+            <h3 class="color-code">#aaff00<br>rgb(170, 255, 0)</h3>
           </div>
         </article>
         <article>
@@ -1177,8 +1176,8 @@ nav {
         </article>
         <article>
           <div class="color-box" id="light-luna" style="background: #a7ebf2">
-            <h2 class="color-title contrast-me">Light Luna</h2>
-            <h3 class="color-code contrast-me">#a7ebf2<br>rgb(167, 235, 242)</h3>
+            <h2 class="color-title">Light Luna</h2>
+            <h3 class="color-code">#a7ebf2<br>rgb(167, 235, 242)</h3>
           </div>
         </article>
         <article>
@@ -1207,8 +1206,8 @@ nav {
         </article>
         <article>
           <div class="color-box" id="regent-blue" style="background: #aad6e6">
-            <h2 class="color-title contrast-me">Regent Blue</h2>
-            <h3 class="color-code contrast-me">#aad6e6<br>rgb(170, 214, 230)</h3>
+            <h2 class="color-title">Regent Blue</h2>
+            <h3 class="color-code">#aad6e6<br>rgb(170, 214, 230)</h3>
           </div>
         </article>
       </section>
@@ -1291,14 +1290,14 @@ nav {
         </article>
         <article>
           <div class="color-box" id="pink-charge" style="background: #d66cb9">
-            <h2 class="color-title contrast-me">Pink Charge</h2>
-            <h3 class="color-code contrast-me">#d66cb9<br>rgb(214, 108, 185)</h3>
+            <h2 class="color-title">Pink Charge</h2>
+            <h3 class="color-code">#d66cb9<br>rgb(214, 108, 185)</h3>
           </div>
         </article>
         <article>
           <div class="color-box" id="magnetos-magenta" style="background: #B01998">
-            <h2 class="color-title contrast-me">Magneto's Magente</h2>
-            <h3 class="color-code contrast-me">#b01998<br>rgb(176, 25, 152)</h3>
+            <h2 class="color-title">Magneto's Magente</h2>
+            <h3 class="color-code">#b01998<br>rgb(176, 25, 152)</h3>
           </div>
         </article>
          <article>
@@ -1423,8 +1422,8 @@ nav {
         </article>
         <article>
           <div class="color-box" id="white-owl" style="background: #f4f3f7">
-            <h2 class="color-title contrast-me">white owl</h2>
-            <h3 class="color-code contrast-me">#f4f3f7<br>rgb(244, 243, 247)</h3>
+            <h2 class="color-title">white owl</h2>
+            <h3 class="color-code">#f4f3f7<br>rgb(244, 243, 247)</h3>
           </div>
         </article>
         <article>
@@ -1435,8 +1434,8 @@ nav {
         </article>
         <article>
           <div class="color-box" id="navajo-white" style="background: #fbe1b5">
-            <h2 class="color-title contrast-me">Navajo White</h2>
-            <h3 class="color-code contrast-me">#fbe1b5<br>rgb(251, 225, 181)</h3>
+            <h2 class="color-title">Navajo White</h2>
+            <h3 class="color-code">#fbe1b5<br>rgb(251, 225, 181)</h3>
           </div>
         </article>
       </section>
@@ -1452,9 +1451,54 @@ nav {
   <footer class = "pallet-footer"></footer>
   
   <script>
+  function parseColorToRgb(colorStr) {
+    if (!colorStr) return null;
+    const temp = document.createElement("div");
+    temp.style.color = colorStr;
+    document.body.appendChild(temp);
+    const computed = getComputedStyle(temp).color;
+    document.body.removeChild(temp);
+
+    const match = computed.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/i);
+    if (!match) return null;
+    return {
+      r: Number(match[1]),
+      g: Number(match[2]),
+      b: Number(match[3]),
+    };
+  }
+
+  function isLightBackground({ r, g, b }) {
+    // Relative luminance (WCAG formula) for accurate contrast across hues like yellow/peach
+    const toLinear = (c) => {
+      const s = c / 255;
+      return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+    };
+    const luminance =
+      0.2126 * toLinear(r) + 0.7152 * toLinear(g) + 0.0722 * toLinear(b);
+    return luminance > 0.35;
+  }
+
+  function updateColorBoxContrast() {
+    document.querySelectorAll("article .color-box").forEach((box) => {
+      const bg = box.style.backgroundColor || getComputedStyle(box).backgroundColor;
+      const rgb = parseColorToRgb(bg);
+      if (!rgb) return;
+
+      const lightBg = isLightBackground(rgb);
+      const textColor = lightBg ? "#141416" : "#ffffff";
+
+      box.querySelectorAll(".color-title, .color-code").forEach((el) => {
+        el.style.color = textColor;
+      });
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", updateColorBoxContrast);
+
   // App State
   let colors = [];
-  const PALETTE_SIZE = 6;
+  const PALETTE_SIZE = 5;
   
   // Helper Functions
   function getRandomHex() {
